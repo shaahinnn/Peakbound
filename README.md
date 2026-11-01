@@ -1,10 +1,15 @@
 # Peakbound
 
-Peakbound is a 2D Unity hill-climb driving game. Drive a red car across rolling hills, rocky underground paths, and tunnels while collecting coins and keeping an eye on your fuel.
+A 2D Unity hill-climb driving game. Drive a red car over rolling hills, rocky underground paths, and tunnels while collecting coins and managing fuel.
 
-## Gameplay Demo
+[▶ Watch or download the gameplay demo](https://github.com/shaahinnn/Peakbound/releases/download/demo-v1.0/PeakBound.mp4)
 
-[▶ Watch or download the Peakbound gameplay demo (MP4)](https://github.com/shaahinnn/Peakbound/releases/download/demo-v1.0/PeakBound.mp4)
+## Gameplay systems
+
+- Vehicle movement and physics
+- Wheel rotation and vehicle balance
+- Coin collection and fuel management
+- Gameplay UI and pause controls
 
 ## Screenshots
 
@@ -19,3 +24,9 @@ Peakbound is a 2D Unity hill-climb driving game. Drive a red car across rolling 
 
 ### Low fuel
 ![Red car in a tunnel with the low-fuel warning visible](Screenshots/low-fuel.png)
+
+## Open the project
+
+1. Clone or download this repository.
+2. Open the project folder in Unity Hub.
+3. Use the Unity Editor version listed in `ProjectSettings/ProjectVersion.txt`.
