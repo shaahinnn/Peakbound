@@ -2,7 +2,7 @@
 
 A 2D Unity hill-climb driving game. Drive a red car over rolling hills, rocky underground paths, and tunnels while collecting coins and managing fuel.
 
-[▶ Watch or download the gameplay demo](https://github.com/shaahinnn/Peakbound/releases/download/demo-v1.0/PeakBound.mp4)
+**[▶ Watch or download the gameplay demo](https://github.com/shaahinnn/Peakbound/releases/download/demo-v1.0/PeakBound.mp4)**
 
 ## Gameplay systems
 
@@ -10,6 +10,12 @@ A 2D Unity hill-climb driving game. Drive a red car over rolling hills, rocky un
 - Wheel rotation and vehicle balance
 - Coin collection and fuel management
 - Gameplay UI and pause controls
+
+## Technical breakdown
+
+- **Driving input:** `PlayerController` reads the Unity Input System and drives the car's `Rigidbody2D`; a tyre-ground contact check controls when braking input is applied.
+- **Run progression:** `CoinCollect` uses 2D trigger/layer checks to award score and play feedback. `FuelController` drains fuel over time, updates the fuel display and low-fuel warning, then disables driving and opens the game-over panel when fuel runs out.
+- **Challenge:** Connect driving, pickups, and fuel pressure to clear feedback. The score and fuel systems update the HUD and audio alongside the run state.
 
 ## Screenshots
 
